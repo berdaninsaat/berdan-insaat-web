@@ -1,129 +1,180 @@
-
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-  <meta name="google-site-verification" content="pyCtAOhv_raNb6kOWZTrSSonm471mOaMgME6MIqIZ6A" />
-<meta name="google-site-verification" content="rNM8LsdrUTMxpPuuO-vxrL4K0cN6FOtffdIvwhWUqNc" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BERDAN İNŞAAT - İnşaat, taahhüt, tadilat ve anahtar teslim proje çözümleri.">
+<meta name="google-site-verification" content="pyCtAOhv_raNb6kOWZTrSSonm471mOaMgME6MIqIZ6A">
 <title>BERDAN İNŞAAT | Resmî Web Sitesi</title>
-  <meta name="description" content="BERDAN İNŞAAT resmî web sitesi. İstanbul'da güvenilir inşaat, yapı ve proje hizmetleri. Projelerimizi ve iletişim bilgilerimizi inceleyin.">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#111;color:white}
-header{background:#171717;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:25px;font-weight:900;color:#d6ad60;letter-spacing:2px}
-nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
-nav a:hover{color:#d6ad60}
-.hero{min-height:570px;background:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.3)),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:70px 9%}
-.hero-content{max-width:650px}
-.hero h1{font-size:55px;line-height:1.15;margin:18px 0}
-.hero h1 span{color:#d6ad60}
-.hero p{font-size:18px;line-height:1.7;color:#ddd}
-.btn{display:inline-block;background:#c69b50;color:#111;padding:15px 27px;margin-top:25px;text-decoration:none;font-weight:bold;border-radius:3px}
-section{padding:85px 9%}
-.section-title{text-align:center;margin-bottom:45px}
-.section-title h2{font-size:34px;color:#d6ad60;margin-bottom:12px}
-.section-title p{color:#aaa}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about img{width:100%;border-radius:5px}
-.about h2{font-size:32px;margin-bottom:20px}
-.about p{color:#bbb;line-height:1.9}
-.services{background:#191919}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#202b28;background:#fff;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.container{width:min(1150px,92%);margin:auto}
+header{background:#14251f;color:white;position:sticky;top:0;z-index:10}
+nav{min-height:85px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo img{width:175px;max-height:65px;object-fit:contain;background:white;border-radius:5px;padding:4px}
+.menu{display:flex;gap:25px;flex-wrap:wrap;font-size:14px}
+.menu a:hover{color:#d9ad62}
+.hero{min-height:570px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(12,29,23,.94),rgba(12,29,23,.48)),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:720px;padding:90px 0}
+.eyebrow{color:#d9ad62;font-size:13px;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin:20px 0}
+.hero p{font-size:19px;color:#e3e9e5;max-width:600px}
+.btn{display:inline-block;background:#d9ad62;color:#14251f;padding:13px 25px;margin-top:25px;font-weight:bold;border-radius:3px}
+section{padding:85px 0}
+.heading{max-width:700px;margin-bottom:38px}
+.heading h2{font-size:clamp(30px,4vw,43px);line-height:1.2;margin:12px 0}
+.heading p{color:#68736e}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-image{width:100%;height:390px;object-fit:cover;border-radius:5px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+.features div{font-weight:bold}
+.features div:before{content:"✓ ";color:#b18a43}
+.services{background:#f5f4ef}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#222;padding:30px;border-bottom:3px solid #c69b50}
-.card h3{color:#d6ad60;margin-bottom:15px}
-.card p{color:#bbb;line-height:1.7}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.project img{width:100%;height:260px;object-fit:contain;background:white;border-radius:4px}
-.project h3{margin-top:12px;color:#d6ad60}
-.contact{background:#191919;text-align:center}
-.contact p{color:#ccc;line-height:2;font-size:17px}
-footer{background:#080808;text-align:center;padding:25px;color:#888}
+.card{background:white;padding:30px;border-bottom:4px solid #d9ad62}
+.card span{color:#b18a43;font-size:13px;font-weight:bold}
+.card h3{margin:12px 0;font-size:21px}
+.card p{color:#68736e}
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.project{overflow:hidden;background:#f5f4ef;border-radius:5px}
+.project img{width:100%;height:300px;object-fit:cover;display:block}
+.project h3{padding:18px 20px}
+.contact{background:#14251f;color:white}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}
+.contact p{color:#d5ded8;margin:10px 0 20px}
+.contact-info{border:1px solid #53645c;padding:28px}
+.contact-info strong{color:#d9ad62;display:block;margin-top:12px}
+footer{background:#0b1712;color:#cbd4ce;padding:24px 0;font-size:13px}
 @media(max-width:750px){
-header{gap:18px}
-nav a{display:inline-block;margin:6px}
-.hero h1{font-size:39px}
-.about,.cards,.projects{grid-template-columns:1fr}
-section{padding:60px 7%}
+nav{padding:12px 0;flex-direction:column}
+.menu{justify-content:center;gap:14px}
+.about,.cards,.contact-grid,.projects-grid{grid-template-columns:1fr}
+.about-image{height:280px}
+section{padding:60px 0}
+.project img{height:240px}
 }
 </style>
 </head>
 <body>
-
-<img src="berdan-insaat-logo.png" alt="BERDAN İNŞAAT" style="width:180px; height:auto;">
-
 <header>
-<div class="logo">BERDAN İNŞAAT</div>
+<div class="container">
 <nav>
-<a href="#anasayfa">Ana Sayfa</a>
+<a class="logo" href="#anasayfa">
+<img src="assets/berdan-insaat-logo.png" alt="BERDAN İNŞAAT Logo">
+</a>
+<div class="menu">
 <a href="#hakkimizda">Hakkımızda</a>
-<a href="#hizmetler">Hizmetlerimiz</a>
-<a href="#projeler">Projelerimiz</a>
+<a href="#hizmetler">Hizmetler</a>
+<a href="#projeler">Projeler</a>
 <a href="#iletisim">İletişim</a>
+</div>
 </nav>
+</div>
 </header>
 
-<div class="hero" id="anasayfa">
+<main>
+<section class="hero" id="anasayfa">
+<div class="container">
 <div class="hero-content">
-<p>GÜVEN • KALİTE • SAĞLAMLIK</p>
-<h1>Geleceği <span>Birlikte</span> İnşa Ediyoruz</h1>
-<p>BERDAN İNŞAAT olarak sağlam yapılar, kaliteli hizmet ve güvenilir çözümler sunmayı hedefliyoruz.</p>
-<a class="btn" href="#iletisim">BİZE ULAŞIN</a>
+<div class="eyebrow">GÜVEN • KALİTE • SAĞLAM YAPILAR</div>
+<h1>Geleceği birlikte inşa ediyoruz.</h1>
+<p>BERDAN İNŞAAT olarak güvenilir, kaliteli ve uzun ömürlü yapılar için çalışıyoruz.</p>
+<a class="btn" href="#iletisim">Bizimle İletişime Geçin</a>
 </div>
 </div>
+</section>
 
 <section id="hakkimizda">
-<div class="about">
+<div class="container about">
 <div>
-<h2>Hakkımızda</h2>
-<p>BERDAN İNŞAAT olarak inşaat sektöründe kaliteyi, güveni ve müşteri memnuniyetini ön planda tutuyoruz. Her projeye özenle yaklaşıyor, sağlam ve estetik yapılar için çalışıyoruz.</p>
-<p>Amacımız, geleceğe değer katan yaşam alanları oluşturmaktır.</p>
+<div class="eyebrow">BİZ KİMİZ?</div>
+<div class="heading">
+<h2>Sağlam temeller, güvenilir iş ortaklığı.</h2>
+<p>Her projeye özen, planlama ve sorumlulukla yaklaşıyoruz. Hedefimiz kaliteli işçilik ve güvenilir hizmet anlayışıyla kalıcı değerler üretmek.</p>
 </div>
-<img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=85" alt="İnşaat çalışması">
+<div class="features">
+<div>Kaliteli işçilik</div>
+<div>Titiz planlama</div>
+<div>Güvenilir hizmet</div>
+<div>Şeffaf iletişim</div>
+</div>
+</div>
+<img class="about-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Modern yapı">
 </div>
 </section>
 
 <section class="services" id="hizmetler">
-<div class="section-title">
-<h2>Hizmetlerimiz</h2>
-<p>Kaliteli ve güvenilir inşaat çözümleri</p>
+<div class="container">
+<div class="heading">
+<div class="eyebrow">HİZMETLERİMİZ</div>
+<h2>İhtiyacınıza uygun inşaat çözümleri</h2>
+<p>Projenizin her aşamasında çözüm odaklı hizmet anlayışı.</p>
 </div>
 <div class="cards">
-<div class="card"><h3>🏗️ İnşaat</h3><p>Modern ve sağlam yapı projeleri için özenli çalışmalar.</p></div>
-<div class="card"><h3>🏢 Proje Yönetimi</h3><p>Projelerin planlı ve düzenli şekilde yürütülmesi.</p></div>
-<div class="card"><h3>🏠 Tadilat ve Yenileme</h3><p>Yaşam alanları için yenileme ve geliştirme çözümleri.</p></div>
+<div class="card">
+<span>01 / PROJE</span>
+<h3>İnşaat ve Taahhüt</h3>
+<p>Konut ve ticari yapı projelerinde planlama ve uygulama hizmetleri.</p>
+</div>
+<div class="card">
+<span>02 / YENİLEME</span>
+<h3>Tadilat ve Yenileme</h3>
+<p>Yaşam ve çalışma alanlarının ihtiyaçlara uygun şekilde yenilenmesi.</p>
+</div>
+<div class="card">
+<span>03 / TESLİM</span>
+<h3>Anahtar Teslim Çözümler</h3>
+<p>Proje kapsamına göre koordineli ve bütüncül uygulama hizmetleri.</p>
+</div>
+</div>
 </div>
 </section>
 
 <section id="projeler">
-<div class="section-title">
+<div class="container">
+<div class="heading">
+<div class="eyebrow">ÇALIŞMALARIMIZ</div>
 <h2>Projelerimiz</h2>
-<p>Çalışmalarımızdan örnekler</p>
+<p>BERDAN İNŞAAT projelerinden örnekler.</p>
 </div>
-
-<div class="projects">
+<div class="projects-grid">
 <div class="project">
-<img src="berdan-proje-belgesi-1.png" alt="BERDAN İNŞAAT Proje Belgesi 1">
-<h3>BERDAN İNŞAAT - Proje Belgesi 1</h3>
+<img src="assets/berdan-proje-belgesi-1.png" alt="BERDAN İNŞAAT Projesi 1">
+<h3>Proje 1</h3>
 </div>
 <div class="project">
-<img src="berdan-proje-belgesi-2.png" alt="BERDAN İNŞAAT Proje Belgesi 2">
-<h3>BERDAN İNŞAAT - Proje Belgesi 2</h3>
+<img src="assets/berdan-proje-belgesi-2.png" alt="BERDAN İNŞAAT Projesi 2">
+<h3>Proje 2</h3>
+</div>
 </div>
 </div>
 </section>
 
 <section class="contact" id="iletisim">
-<div class="section-title"><h2>Bizimle İletişime Geçin</h2></div>
-<p><strong>Telefon:</strong> +90 538 334 41 49</p>
-<p><strong>E-posta:</strong> berdaninsaat@gmail.com</p>
-<p><strong>Adres:</strong> Cumhuriyet Mahallesi, Aşık Veysel Caddesi No: 62/B, Küçükçekmece, İstanbul</p>
-<a class="btn" href="https://wa.me/905383344149">WHATSAPP'TAN ULAŞIN</a>
+<div class="container contact-grid">
+<div>
+<div class="eyebrow">İLETİŞİM</div>
+<h2 style="font-size:42px;line-height:1.2;margin:15px 0">Yeni projenizi birlikte konuşalım.</h2>
+<p>Teklif, iş birliği ve proje görüşmeleri için bize ulaşabilirsiniz.</p>
+<a class="btn" href="tel:+905383344149">Bizi Arayın</a>
+</div>
+<div class="contact-info">
+<strong>Telefon</strong>
+<p><a href="tel:+905383344149">+90 538 334 41 49</a></p>
+<strong>E-posta</strong>
+<p><a href="mailto:berdaninsaat@gmail.com">berdaninsaat@gmail.com</a></p>
+<strong>Adres</strong>
+<p>Cumhuriyet Mahallesi, Aşık Veysel Caddesi, No: 62/B, Küçükçekmece, İstanbul, Türkiye</p>
+</div>
+</div>
 </section>
+</main>
 
-<footer>© 2026 BERDAN İNŞAAT | Tüm Hakları Saklıdır.</footer>
-
+<footer>
+<div class="container">© 2026 BERDAN İNŞAAT. Tüm hakları saklıdır.</div>
+</footer>
 </body>
 </html>
